@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #141414;
+    color: white;
+}
+
+/* Navbar */
+header {
+    padding: 20px 50px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #e50914;
+}
+
+/* Banner */
+.banner {
+    padding: 10px 50px;
+    font-size: 22px;
+}
+
+/* Movies row */
+.movies {
+    display: flex;
+    gap: 20px;
+    padding: 20px 50px;
+    overflow-x: auto;
+}
+
+/* Movie card */
+.movie {
+    min-width: 200px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.movie img {
+    width: 200px;
+    height: 300px;
+    border-radius: 6px;
+}
+
+.movie:hover {
+    transform: scale(1.15);
+}
+
+/* Popup */
+.popup {
+    display: none;
+    position: fixed;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #222;
+    padding: 25px;
+    border-radius: 10px;
+}
